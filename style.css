@@ -45,4 +45,9 @@
 .heart::after {
     left: 50px;
     top: 0;
+
+}
+
+button {
+    font-size: 30px;
 }
