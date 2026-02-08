@@ -1,0 +1,48 @@
+.output {
+    margin-top: 30px;
+
+    font-size: 30px;
+    color: orangered;
+}
+/* Контейнер для центрирования */
+.wrapper {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+
+}
+.wrapper-none {
+    display: none;
+}
+
+/* Основной стиль сердца */
+.heart {
+    position: relative;
+    width: 100px;
+    height: 90px;
+    background-color: red; /* Цвет сердца */
+    transform: rotate(-45deg); /* Поворот */
+}
+
+/* Создание двух половинок сердца */
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%; /* Скругление для полукруга */
+}
+
+.heart::before {
+    top: -50px;
+    left: 0;
+}
+
+.heart::after {
+    left: 50px;
+    top: 0;
+}
